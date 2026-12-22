@@ -102,3 +102,5 @@ footer a{display:block;color:#fff;margin-bottom:6px;overflow-wrap:anywhere}
  .ad,form{padding:16px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.faq details{border-top:1px solid var(--line);padding:17px 0}.faq details:last-child{border-bottom:1px solid var(--line)}.faq summary{font-weight:600;cursor:pointer;padding-right:10px}.faq details p{margin:12px 0 0;max-width:70ch;color:var(--mut)}

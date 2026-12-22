@@ -1,0 +1,40 @@
+{
+  "siteName": "Роман Шереметьев",
+  "siteUrl": "https://murzzsite.github.io/sheremetev-avito",
+  "lang": "ru",
+  "repo": "murzzsite/sheremetev-avito",
+  "ref": "63JT26983A",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Статьи о продвижении на Авито",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Роман Шереметьев",
+    "jobTitle": "Авитолог",
+    "type": "Person"
+  },
+  "ctaTitle": "Остались вопросы?",
+  "ctaText": "Оставьте заявку — разберём вашу ситуацию и подскажем следующий шаг.",
+  "ctaButton": "Оставить заявку",
+  "ctaUrl": "https://murzzsite.github.io/sheremetev-avito/#audit",
+  "disclaimer": "",
+  "telegramNotify": false,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/presentation.html"
+  ],
+  "indexNowKey": "a6eb5f273f97dce725a983be052318ed",
+  "previewSecret": "111553e2c0b8d9f1",
+  "theme": {
+    "accent": "#1d3bd1",
+    "accent-soft": "#eef1fc",
+    "bg": "#fbfbfe",
+    "surface": "#ffffff",
+    "ink": "#111a3a",
+    "text": "#111a3a",
+    "soft": "#4d5675",
+    "line": "#dde1f0"
+  }
+}
