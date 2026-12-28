@@ -1,22 +1,19 @@
 {
   "site": "https://murzzsite.github.io/sheremetev-avito",
   "updated": "2026-12-28",
-  "awaiting": [
-    {
-      "slug": "kak-podgotovit-dannye-dlya-audita-avito",
-      "path": "articles/kak-podgotovit-dannye-dlya-audita-avito.md",
-      "title": "Как подготовить данные для аудита Авито",
-      "description": "Что собрать для предметного аудита объявлений, расходов и обращений на Авито.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://murzzsite.github.io/sheremetev-avito/blog/preview/fefcc302e8a7/kak-podgotovit-dannye-dlya-audita-avito/"
-    }
-  ],
+  "awaiting": [],
   "scheduled": [],
   "published": [
     {
       "slug": "avito-prosmotry-bez-obrashcheniy",
       "title": "Почему объявления на Авито смотрят, но не пишут",
       "url": "https://murzzsite.github.io/sheremetev-avito/blog/avito-prosmotry-bez-obrashcheniy/",
+      "date": "2026-12-28"
+    },
+    {
+      "slug": "kak-podgotovit-dannye-dlya-audita-avito",
+      "title": "Как подготовить данные для аудита Авито",
+      "url": "https://murzzsite.github.io/sheremetev-avito/blog/kak-podgotovit-dannye-dlya-audita-avito/",
       "date": "2026-12-28"
     }
   ]

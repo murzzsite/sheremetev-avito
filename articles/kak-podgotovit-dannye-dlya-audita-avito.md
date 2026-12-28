@@ -5,7 +5,8 @@ description: Что собрать для предметного аудита о
 slug: kak-podgotovit-dannye-dlya-audita-avito
 category: Продвижение на Авито
 author: Роман Шереметьев
-status: draft
+status: published
+date: 2026-12-28
 notified: false
 ---
 
