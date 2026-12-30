@@ -1,5 +1,5 @@
 {
-  "site": "https://murzzsite.github.io/sheremetev-avito",
+  "site": "https://sheremetev.online",
   "updated": "2026-12-30",
   "awaiting": [],
   "scheduled": [],
@@ -7,13 +7,13 @@
     {
       "slug": "avito-prosmotry-bez-obrashcheniy",
       "title": "Почему объявления на Авито смотрят, но не пишут",
-      "url": "https://murzzsite.github.io/sheremetev-avito/blog/avito-prosmotry-bez-obrashcheniy/",
+      "url": "https://sheremetev.online/blog/avito-prosmotry-bez-obrashcheniy/",
       "date": "2026-12-28"
     },
     {
       "slug": "kak-podgotovit-dannye-dlya-audita-avito",
       "title": "Как подготовить данные для аудита Авито",
-      "url": "https://murzzsite.github.io/sheremetev-avito/blog/kak-podgotovit-dannye-dlya-audita-avito/",
+      "url": "https://sheremetev.online/blog/kak-podgotovit-dannye-dlya-audita-avito/",
       "date": "2026-12-28"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "siteName": "Роман Шереметьев",
-  "siteUrl": "https://murzzsite.github.io/sheremetev-avito",
+  "siteUrl": "https://sheremetev.online",
   "lang": "ru",
   "repo": "murzzsite/sheremetev-avito",
   "ref": "63JT26983A",
@@ -16,7 +16,7 @@
   "ctaTitle": "Остались вопросы?",
   "ctaText": "Оставьте заявку — разберём вашу ситуацию и подскажем следующий шаг.",
   "ctaButton": "Оставить заявку",
-  "ctaUrl": "https://murzzsite.github.io/sheremetev-avito/#audit",
+  "ctaUrl": "https://sheremetev.online/#audit",
   "disclaimer": "",
   "telegramNotify": false,
   "cadenceDays": 7,
