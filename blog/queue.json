@@ -1,7 +1,16 @@
 {
   "site": "https://sheremetev.online",
   "updated": "2026-12-30",
-  "awaiting": [],
+  "awaiting": [
+    {
+      "slug": "otvet-na-vopros-o-tsene",
+      "path": "articles/otvet-na-vopros-o-tsene.md",
+      "title": "Как отвечать на вопрос о цене на Авито, чтобы покупатель мог сравнить варианты",
+      "description": "Как отвечать на вопрос о цене на Авито, если продаёте товар, услугу или заказ по расчёту. Разберите примеры переписок и проверьте ответы своей команды.",
+      "reading_time": "10 мин чтения",
+      "preview_url": "https://sheremetev.online/blog/preview/7e0488eeed01/otvet-na-vopros-o-tsene/"
+    }
+  ],
   "scheduled": [],
   "published": [
     {
