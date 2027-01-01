@@ -34,8 +34,25 @@ document.querySelectorAll('[data-topic]').forEach((a) => a.addEventListener('cli
   form.elements.topic.value = a.dataset.topic;
 }));
 
+let sendingLead = false;
+async function submitLead(options) {
+  const request = new AbortController();
+  const deadline = setTimeout(() => request.abort(), 15000);
+  sendingLead = true;
+  try {
+    const response = await fetch(LEAD_ENDPOINT, { ...options, signal: request.signal });
+    if (!response.ok) throw new Error('HTTP ' + response.status);
+    const receipt = await response.json();
+    if (!receipt || receipt.ok !== true) throw new Error('No delivery confirmation');
+  } finally {
+    clearTimeout(deadline);
+    sendingLead = false;
+  }
+}
+
 form.addEventListener('submit', async (e) => {
   e.preventDefault();
+  if (sendingLead) return;
   {
     const fields = e.currentTarget.elements;
     if (fields._gotcha.value || e.currentTarget.querySelector('button[type="submit"]').disabled) return;
@@ -64,12 +81,11 @@ form.addEventListener('submit', async (e) => {
   btn.disabled = true;
   msg.textContent = 'Отправляем…';
   try {
-    const r = await fetch(LEAD_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(withChecklistSource(data)) });
-    if (!r.ok) throw new Error(r.status);
+    await submitLead({ method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(withChecklistSource(data)) });
     form.reset();
     msg.textContent = 'Заявка отправлена, скоро свяжемся с вами.';
   } catch (err) {
-    msg.textContent = 'Не получилось отправить. Напишите в Telegram @ramonpicturies или позвоните +7 (918) 948-61-75.';
+    msg.textContent = 'Не удалось подтвердить отправку. Данные остались в форме. Напишите в Telegram @ramonpicturies или позвоните +7 (918) 948-61-75.';
   } finally {
     btn.disabled = false;
   }
